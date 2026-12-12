@@ -4,7 +4,7 @@
 
 first-year computer science undergraduate focusing on low-level distributed infrastructure, concurrent systems execution, and ML inference optimization frameworks.
 
-currently working on: working on distributed systems labs (MIT 6.5840) and OS kernel 
+currently working on: working on distributed systems labs (MIT 6.5840) and OS kernel learning
 
 ---
 
