@@ -27,7 +27,7 @@ infra: supabase, neon, redis, mongodb, docker, firebase, vercel
 * algorithmic problem solving (cses tracker) - 3 problems solved in icpc prelims
 * machine learning and AI algorithms
 * triton kernels & parallelization - go check out my leetgpu solves in this [repo](https://github.com/null-Exception1/learning-triton) using triton
-* distributed systems with go - currently on lab 4 of mit 6.5840 course (Raft), finished implementation of Raft, MapReduce and KV optimistic locking 
+* distributed systems with go - currently on lab 4 of mit 6.5840 course, finished implementation of Raft, MapReduce and KV optimistic locking 
 ---
 
 ### blog
