@@ -4,7 +4,7 @@
 
 first-year computer science undergraduate focusing on low-level distributed infrastructure, concurrent systems execution, and ML inference optimization frameworks.
 
-currently working on: distributed systems labs (MIT 6.5840) and OS kernel learning
+currently working on: OS kernel learning
 
 ---
 
@@ -27,7 +27,7 @@ infra: supabase, neon, redis, mongodb, docker, firebase, vercel
 * algorithmic problem solving (cses tracker) - 3 problems solved in icpc prelims
 * machine learning and AI algorithms
 * triton kernels & parallelization - go check out my leetgpu solves in this [repo](https://github.com/null-Exception1/learning-triton) using triton
-* distributed systems with go - currently on lab 5 of mit 6.5840 course, finished implementation of KVRaft, Raft, MapReduce and KV optimistic locking 
+* distributed systems with go - MIT 6.5840 fully completed with implementations of KVSharding, KVRaft, Raft, MapReduce and KV optimistic locking (solutions not public for obvious reasons)
 ---
 
 ### blog
