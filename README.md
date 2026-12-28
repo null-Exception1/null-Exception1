@@ -32,6 +32,7 @@ infra: supabase, neon, redis, mongodb, docker, firebase, vercel
 
 ### blog
 
+* [My Review of MIT 6.5840 Distributed Systems Course with Go](https://null-exception1.github.io/blog/posts/distributedsystems/) - review of the MIT course 6.5840 i completed on my thought process regarding learning distributed systems
 * [Cellular Automata with FeedForward Neural Nets as Neurons (and chemicals)](https://null-exception1.github.io/blog/posts/evNET/) - cellular automata's applications to brain design using non-linear complex behavioral neurons
 * [RSQR: A New Perspective on Efficient KV-Cache Eviction for Streaming LLMs](https://null-exception1.github.io/blog/posts/RSQR/) - designing a RoPE re-rotation scheme for KV-cache eviction, diagnosing a numerical drift bug, and proposing it as an RFC to vLLM
 * [The LLM Rabbit Hole](https://null-exception1.github.io/blog/posts/dllm/) - exploring speculative decoding and block-wise quantization for LLM inference; documents where the design failed and why
