@@ -8,7 +8,7 @@ currently working on: small break
 
 ---
 
-languages: c, go, python, typescript, javascript, assembly
+languages: c, c++, go, python, typescript, javascript, assembly
 
 frameworks: grpc, tensorflow.keras or pytorch, next.js (app router) + tailwind css, socket.io or pubnub, SDL3/pygame (i guess), discord.py, fastapi, flask, selenium
 
